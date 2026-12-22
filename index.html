@@ -28,12 +28,12 @@ main{flex:1;width:100%}.heading{padding:42px 0 25px}.heading h1{font:normal 38px
 .about{margin-inline:auto}.about h1{color:#52392b}
 @media(max-width:750px){.home-hero{padding:25px;gap:25px;grid-template-columns:1fr minmax(0,43%)}.home-hero .hero-subtitle{font-size:19px}}
 @media(max-width:550px){.home-hero{margin-top:22px;display:flex;flex-direction:column;align-items:stretch;padding:22px;gap:18px}.hero-copy{padding:6px 0 0}.home-hero h1{font-size:44px}.home-hero .hero-subtitle{font-size:20px}.home-hero .presentation-link{margin-top:20px;padding-top:12px}.hero-photo{max-height:420px;object-fit:contain}.listing{padding-top:24px}}
-</style>
+.home-hero{display:block;padding:42px 48px;margin:32px 0 28px}.hero-copy{padding:10px 0}.home-hero .hero-subtitle{max-width:none}@media(max-width:550px){.home-hero{padding:28px 22px}.hero-copy{padding:0}}</style>
 </head>
 <body>
 <header class="site-header"><div class="wrap header-inner"><nav class="header-nav" aria-label="Navigation principale"><a href="#accueil" id="nav-blog">Blog</a><a href="#a-propos" id="nav-about">À propos</a></nav></div></header>
 <main><div class="wrap">
-<section id="blog"><div class="heading home-hero"><div class="hero-copy"><h1>Le blog</h1><p class="hero-subtitle">Fragments d'une pensée en construction.</p><a class="presentation-link" href="#a-propos">Qui suis-je ? <span>Lire ma présentation</span></a></div><img class="hero-photo" src="images/ambiance-intimiste.webp" alt="Un salon chaleureux éclairé par des bougies, de nuit." width="1122" height="1402" fetchpriority="high"></div>
+<section id="blog"><div class="heading home-hero"><div class="hero-copy"><h1>Le blog</h1><p class="hero-subtitle">Fragments d'une pensée en construction.</p><a class="presentation-link" href="#a-propos">Qui suis-je ? <span>Lire ma présentation</span></a></div></div>
 <nav class="filters" aria-label="Catégories"><a href="#accueil" data-category="all">Tous les articles</a><a href="#connaitre" data-category="Savoir">Savoir</a><a href="#comprendre" data-category="Réflexion">Réflexion</a><a href="#agir" data-category="Méthode">Méthode</a></nav>
 <section class="listing"><h2 id="listing-title">Derniers articles</h2><div class="grid" id="articles" aria-live="polite"></div><noscript>Activez JavaScript pour afficher les articles.</noscript></section></section>
 <section class="about" id="about" hidden><h1>Qui suis je?</h1><div class="presentation"><p>Quelqu'un.</p>
